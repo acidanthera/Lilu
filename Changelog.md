@@ -2,6 +2,7 @@ Lilu Changelog
 ==============
 #### v1.7.3
 - Added Tiger Lake H CPU model, thanks @Elezorn
+- Added Alder Lake-N CPU model, thanks @wl-danshari
 
 #### v1.7.2
 - Fixed AMDSupport lockups & panics in macOS 26
