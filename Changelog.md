@@ -4,6 +4,7 @@ Lilu Changelog
 - Added Tiger Lake H CPU model, thanks @Elezorn
 - Added Alder Lake-N CPU model, thanks @wl-danshari
 - Added Raptor Lake-N CPU model, thanks @samuelnotfounds
+- Increased the trampoline pool to 8 KiB on 64-bit, fixing silently failed routes with many plugins
 
 #### v1.7.2
 - Fixed AMDSupport lockups & panics in macOS 26
