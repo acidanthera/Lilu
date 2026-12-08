@@ -646,8 +646,13 @@ private:
 
 	/**
 	 *  The minimal reasonable memory requirement
+	 *  Newer macOS with several plugins routing many functions can exceed 4 KiB.
 	 */
+#if defined(__x86_64__)
+	static constexpr size_t TempExecutableMemorySize {8192};
+#else
 	static constexpr size_t TempExecutableMemorySize {4096};
+#endif
 
 	/**
 	 *  As of 10.12 we seem to be not allowed to call vm_ functions from several places including onKextSummariesUpdated.
